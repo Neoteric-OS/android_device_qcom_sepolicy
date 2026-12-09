@@ -47,3 +47,5 @@ allow vendor_imsvtdaemon package_native_service:service_manager find;
 dontaudit vendor_imsvtdaemon default_android_service:service_manager find;
 dontaudit vendor_imsvtdaemon vendor_sys_gpp_prop:file r_file_perms;
 dontaudit vendor_imsvtdaemon vendor_default_prop:file r_file_perms;
+
+binder_call(vendor_hal_imsrtphal_server, vendor_imsvtdaemon);
